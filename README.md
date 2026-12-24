@@ -97,7 +97,7 @@ npm run dev
 Saynote is a voice memo service: talk for about a minute and the memo is saved. The recording is converted to text, and AI adds a one-line title, emotion tags and the reasoning behind them. Emotion tags are limited to a vocabulary based on the "automatic thoughts" of cognitive behavioral therapy (CBT), so daily feelings can be looked back on with the same yardstick.
 
 - **Period**: September 2025 – April 2026
-- **Role**: Solo. Planning, UI design, frontend, API and infrastructure
+- **Role**: Personal project. Planning, UI design, frontend, API and infrastructure
 - **Repositories**: Web app (this repo) · Mobile app [voicememo-app](https://github.com/zzang535/voicememo-app)
 
 ### Key Features
@@ -166,7 +166,7 @@ npm run dev
 Saynote(세이노트)는 1분쯤 말하면 메모가 남는 음성 메모 서비스입니다. 녹음한 음성을 글로 바꾸고, AI가 한 줄 제목 · 감정 태그 · 그 근거를 붙입니다. 감정 태그는 인지행동치료(CBT)의 「자동적 사고」에 바탕을 둔 단어로만 고르게 해서, 매일의 기분을 같은 기준으로 돌아볼 수 있습니다.
 
 - **기간**: 2025년 9월 ~ 2026년 4월
-- **역할**: 1인 개발. 기획 · UI 디자인 · 프런트엔드 · API · 인프라
+- **역할**: 개인 프로젝트. 기획 · UI 디자인 · 프런트엔드 · API · 인프라
 - **저장소**: 웹 앱(이 저장소) · 모바일 앱 [voicememo-app](https://github.com/zzang535/voicememo-app)
 
 ### 주요 기능
